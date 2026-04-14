@@ -1,82 +1,357 @@
 [
   {
-    "link": "https://habr.com/ru/articles/1023028/",
-    "title": "На один плюс больше. Сервер Mobian на OnePlus 6. Оказалось слишком просто",
-    "date": "13-04-2026__17:16:18"
+    "link": "https://habr.com/ru/articles//ru/companies/paybeam/articles/1023278/",
+    "title": "Обмен авто на авто: как мы строим Tinder для автомобилей, архитектура Go-монолита за 3 месяца",
+    "date": "2026-14-04"
   },
   {
-    "link": "https://habr.com/ru/articles/1023012/",
-    "title": "Эра ИИ-агентов наступила: выбираем лучшего цифрового сотрудника",
-    "date": "13-04-2026__16:24:44"
+    "link": "https://habr.com/ru/articles//ru/companies/sberbank/articles/1015262/",
+    "title": "Database-клиент для GigaIDE",
+    "date": "2026-14-04"
   },
   {
-    "link": "https://habr.com/ru/articles/1022968/",
-    "title": "Проект «Уровень-Спутник» или как мы сделали платформу для гидрологов",
-    "date": "13-04-2026__14:49:53"
+    "link": "https://habr.com/ru/articles//ru/articles/1023082/",
+    "title": "ИИ-аватар по фото бесплатно: создаю говорящее видео из фотографии в Telegram за 2 минуты",
+    "date": "2026-13-04"
   },
   {
-    "link": "https://habr.com/ru/companies/doubletapp/articles/1022826/",
-    "title": "Как мы собрали русскоязычный датасет олимпиадной математики (и зачем это нужно AI)",
-    "date": "13-04-2026__13:58:40"
+    "link": "https://habr.com/ru/articles//ru/companies/ranvik/articles/1023076/",
+    "title": "Нейросеть для фото ИИ: Генерация изображений бесплатно в продукте и управляемый визуальный пайплайн",
+    "date": "2026-13-04"
   },
   {
-    "link": "https://habr.com/ru/companies/doubletapp/articles/1022826/",
-    "title": "Как мы собрали русскоязычный датасет олимпиадной математики (и зачем это нужно AI)",
-    "date": "13-04-2026__13:58:40"
+    "link": "https://habr.com/ru/articles//ru/companies/bothub/articles/1023070/",
+    "title": "Claude: как пользоваться нейросетью в России в 2026 году",
+    "date": "2026-13-04"
   },
   {
-    "link": "https://habr.com/ru/articles/1022918/",
-    "title": "Создаем WCAG-доступный DatePicker на React: как Claude пишет основу, а мы доводим до ума",
-    "date": "13-04-2026__13:52:39"
+    "link": "https://habr.com/ru/articles//ru/articles/1023024/",
+    "title": "Посчитал, сколько токенов Claude тратит на «Конечно!» и «Отлично!». 11% счёта",
+    "date": "2026-13-04"
   },
   {
-    "link": "https://habr.com/ru/articles/1022582/",
-    "title": "Plumb Messenger, или все-таки Titanium? Как я подсматривал у больших дядь и создавал бекэнд для самописного мессенджера",
-    "date": "13-04-2026__13:38:36"
+    "link": "https://habr.com/ru/articles//ru/articles/1022800/",
+    "title": "Мы внедрили ИИ в мозг крысы. Теперь она разбирается в Python и астрономии",
+    "date": "2026-13-04"
   },
   {
-    "link": "https://habr.com/ru/articles/1022914/",
+    "link": "https://habr.com/ru/articles//ru/articles/1022914/",
     "title": "Новый народный мессенджер России ч.2. Ловите Ласточку",
-    "date": "13-04-2026__13:12:41"
+    "date": "2026-13-04"
   },
   {
-    "link": "https://habr.com/ru/articles/1021096/",
-    "title": "Оживляем диаграммы последовательности: PlantUML и немного кода",
-    "date": "13-04-2026__13:05:39"
+    "link": "https://habr.com/ru/articles//ru/articles/1019604/",
+    "title": "Что писала Цветаева о любви. Исследование лирики на Python",
+    "date": "2026-13-04"
   },
   {
-    "link": "https://habr.com/ru/articles/1022900/",
-    "title": "Как одно Telegram-приложение решило 3 главные боли нашего бизнес-сообщества",
-    "date": "13-04-2026__12:46:27"
+    "link": "https://habr.com/ru/articles//ru/articles/1022674/",
+    "title": "Мотивация, оптимизация, коробочка, жабочка и «налог на усталость»",
+    "date": "2026-13-04"
   },
   {
-    "link": "https://habr.com/ru/companies/haulmont/articles/1022864/",
-    "title": "Большая распаковка Java 26. Что этот релиз значит для нас всех?",
-    "date": "13-04-2026__12:30:39"
+    "link": "https://habr.com/ru/articles//ru/articles/1021648/",
+    "title": "AI-субтитры и обработка видео в реальном времени на .NET MAUI",
+    "date": "2026-13-04"
   },
   {
-    "link": "https://habr.com/ru/companies/pt/articles/1021224/",
-    "title": "Начинаем в багбаунти: file upload — больше, чем просто картинка",
-    "date": "13-04-2026__12:10:00"
+    "link": "https://habr.com/ru/articles//ru/articles/1022562/",
+    "title": "Prompt ИИ агента фундаментального анализа рынка",
+    "date": "2026-12-04"
   },
   {
-    "link": "https://habr.com/ru/companies/w_code/articles/1022844/",
-    "title": "Можно ли запустить корпоративную BI+ETL-систему за 1,5 млн рублей? Часть 2: Modus ETL & Modus BI",
-    "date": "13-04-2026__11:52:11"
+    "link": "https://habr.com/ru/articles//ru/articles/1022546/",
+    "title": "Маяк в пустыне: Kotlin DSL для Android-шейдеров",
+    "date": "2026-12-04"
   },
   {
-    "link": "https://habr.com/ru/companies/X5Tech/articles/1022832/",
-    "title": "ИИ — это линза, которая усиливает сильных и ослабляет слабых",
-    "date": "13-04-2026__11:51:09"
+    "link": "https://habr.com/ru/articles//ru/articles/1022434/",
+    "title": "Как я перестал мучить людей дисклеймерами и научил нейросеть заполнять фильтры",
+    "date": "2026-12-04"
   },
   {
-    "link": "https://habr.com/ru/companies/wunderfund/articles/1022820/",
-    "title": "Объясняем векторные базы данных на трех уровнях сложности",
-    "date": "13-04-2026__11:00:54"
+    "link": "https://habr.com/ru/articles//ru/articles/1022392/",
+    "title": "Четыре условия для размещения дата-центров в космосе",
+    "date": "2026-11-04"
   },
   {
-    "link": "https://habr.com/ru/articles/1022808/",
-    "title": "Как школьная идея «списка желаний» превратилась в сервис на 70 000 пользователей",
-    "date": "13-04-2026__10:46:32"
+    "link": "https://habr.com/ru/articles//ru/articles/1022368/",
+    "title": "Разработка реализации системы для Join таблиц в реальном времени на Apache Flink ( Часть 3 )",
+    "date": "2026-11-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1022358/",
+    "title": "Дизайн на 100 миллионов: как мы пересобирали главную страницу Госуслуг",
+    "date": "2026-11-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1022336/",
+    "title": "Загрузка конфигурации из settings.toml в Python: чтение, проверка структуры и преобразование в объекты Pydantic",
+    "date": "2026-11-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1022318/",
+    "title": "Парадокс ансамблей: почему «слабые» модели иногда побеждают «сильные»",
+    "date": "2026-11-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1022092/",
+    "title": "Закрываем самую частую боль DevSecOps: SSO + обязательный 2FA + RBAC в Wazuh через Authentik (и ещё собираем его логи)",
+    "date": "2026-10-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1022056/",
+    "title": "Semantic terminal: AI-генератор однострочников по описанию на естественном языке",
+    "date": "2026-10-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1022042/",
+    "title": "Как я автоматизировал управление информацией и оптимизировал рабочие процессы. История Sapiens OS",
+    "date": "2026-10-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/companies/studyai/articles/1022022/",
+    "title": "Промты для Нано Банана: готовые идеи для фото в нейросети — лаконично и продумано",
+    "date": "2026-10-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/companies/severstal/articles/1022004/",
+    "title": "Перестаньте мешать пользователям: гайд по дружелюбным модальным окнам",
+    "date": "2026-10-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/companies/studyai/articles/1021924/",
+    "title": "ИИ фотосессия по фото — топ-5 лучших нейросетей для генерации реалистичных нейрофотосессий в 2026 году",
+    "date": "2026-10-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1021856/",
+    "title": "Как сделать мобильное приложение удобным и уникальным: 8 шагов от идеи до тестирования",
+    "date": "2026-10-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/companies/studyai/articles/1021748/",
+    "title": "ИИ фотосессия: лучшие нейросети для генерации фото + 21 готовый промпт",
+    "date": "2026-10-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/companies/piter/articles/1021738/",
+    "title": "Простая нейронная сеть на чистом C++",
+    "date": "2026-10-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1021740/",
+    "title": "max-yandexgpt: YandexGPT в мессенджере MAX за 5 строк кода",
+    "date": "2026-10-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1021678/",
+    "title": "ИИ аватар: как создать в Telegram Mini App: React, Django, HeyGen API и генерация видео",
+    "date": "2026-10-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/companies/ozontech/articles/1020990/",
+    "title": "«Свайп вправо» — построй свою стратегию дизайна",
+    "date": "2026-10-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1021606/",
+    "title": "Разработка BI-аналитики для застройщика в Apache Superset",
+    "date": "2026-10-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/companies/studyai/articles/1021574/",
+    "title": "Как сделать карточки для маркетплейса за 5 минут: нейросеть, которая делает фото товара продающим",
+    "date": "2026-09-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1013998/",
+    "title": "Как бы я рассказал про линейную регрессию (если б меня кто-то спросил)",
+    "date": "2026-09-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1021490/",
+    "title": "Ваш собес уже в базе",
+    "date": "2026-09-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1021462/",
+    "title": "Мы выпустили игру в ранний доступ и всё пошло не так",
+    "date": "2026-09-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/companies/ecom_with_love/articles/1021336/",
+    "title": "Как я закрыл магазины, полез на WB и заработал минус 5 млн",
+    "date": "2026-09-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1021402/",
+    "title": "Frontend Status: свежий дайджест фронтенда и AI — 09.04.2026",
+    "date": "2026-09-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/companies/datasapience/articles/1021214/",
+    "title": "Spark SQL Scripting. Новые возможности для инженеров данных",
+    "date": "2026-09-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1021098/",
+    "title": "Анализ документов нейросетью с цитатами из источников: research-docs скилл для Claude Code",
+    "date": "2026-08-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1021084/",
+    "title": "От утилитарного Telegram-бота до полноценной PWA-панели управления VPS: эволюция проекта (v1.13.0 — v1.21.1)",
+    "date": "2026-08-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1021000/",
+    "title": "Как я выбирал стек для SaaS-мониторинга сайтов",
+    "date": "2026-08-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/companies/studyai/articles/1020966/",
+    "title": "Как сгенерировать ИИ открытку на Пасху: 26 готовых промптов для фотосессии, обзоры нейросетей",
+    "date": "2026-08-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/companies/leader-id/articles/1020910/",
+    "title": "Функция красоты и смысла: как промдизайнеры создают вещи, которые нам нравятся",
+    "date": "2026-08-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1019930/",
+    "title": "Парсим MDN и пишем оффлайн RAG-MCP",
+    "date": "2026-08-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/companies/moysklad/articles/1020848/",
+    "title": "Как превращать дизайнерские требования в архитектуру UI-компонента",
+    "date": "2026-08-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1020856/",
+    "title": "Как мы создали новый тестовый фреймворк, адаптируемый к росту проектов",
+    "date": "2026-08-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/companies/vktech/articles/1020010/",
+    "title": "Как дизайн‑токены ускорили дизайн‑код в VK Tech",
+    "date": "2026-08-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1020810/",
+    "title": "Мультиагентная система без LangChain: почему абстракции ломаются и как строить production на чистом Python",
+    "date": "2026-08-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/companies/sberbank/articles/1019478/",
+    "title": "Обновления функциональности GigaIDE за март 2026",
+    "date": "2026-08-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1020786/",
+    "title": "Один скилл, четыре модели — что может пойти не так",
+    "date": "2026-08-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1020748/",
+    "title": "Как делать приложения для Маркетплейса Битрикс24 и не сойти с ума: подводные камни, которых нет в документации",
+    "date": "2026-08-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/companies/ruvds/articles/1013854/",
+    "title": "Как я уместил весь MLOps-пайплайн в 10 строк",
+    "date": "2026-08-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/companies/ascon/articles/1019644/",
+    "title": "Push-уведомления в Linux не работают: история одного багрепорта",
+    "date": "2026-08-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/companies/ssp-soft/articles/1018680/",
+    "title": "Рецензия на книгу «Искусство визуализации в бизнесе. Как представить сложную информацию простыми способами»",
+    "date": "2026-08-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1019836/",
+    "title": "Стриминг ответов в Telegram-боте: новый API и 100 строк Python",
+    "date": "2026-08-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1012004/",
+    "title": "3 архитектурные ошибки в C#, из-за которых проект становится неуправляемым",
+    "date": "2026-08-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/companies/okama/articles/1020458/",
+    "title": "Создание и тестирование пенсионных инвестиционных стратегий с помощью Okama",
+    "date": "2026-08-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1020634/",
+    "title": "Как проектируют приложения и системы, которые не падают под нагрузкой на примере бега, медитации и чая",
+    "date": "2026-08-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1020630/",
+    "title": "Укрощаем рыночный хаос: Пишем Liquid Neural Network (LNN) на PyTorch для алготрейдинга",
+    "date": "2026-08-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1020624/",
+    "title": "Краткий справочник про внимания (self-attention, cross-attention, multi-head attention)",
+    "date": "2026-08-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1020618/",
+    "title": "Аугментация ограничивающих боксов в детекции: форматы, `BboxParams` и типичные ошибки",
+    "date": "2026-08-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1020616/",
+    "title": "Кейс миграции данных из 1С: УПП в 1С: УХ через SQLite и Python COM",
+    "date": "2026-08-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1020510/",
+    "title": "Мобильное приложение DogPlanner. Перезагрузка…",
+    "date": "2026-07-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1020478/",
+    "title": "Как сделать онлайн-шопинг удобнее: 50 UX-приемов от лучших интернет-магазинов одежды",
+    "date": "2026-07-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1020132/",
+    "title": "Ты не можешь построить жизнеспособную дизайн-систему на Tailwind — Часть 1",
+    "date": "2026-07-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1020258/",
+    "title": "Я написал собственный язык программирования на Node.js — и вот что из этого вышло",
+    "date": "2026-07-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/companies/docdoc/articles/1019088/",
+    "title": "Как мы обновили экран «Вы записаны» и выросли по ключевым метрикам",
+    "date": "2026-07-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1017082/",
+    "title": "Разбираем 14 самых популярных бенчмарков для LLM",
+    "date": "2026-06-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1020016/",
+    "title": "Иллюзия логики: как я доказал, что LLM-агенты игнорируют факты, и почему Chain-of-Thought делает только хуже",
+    "date": "2026-06-04"
+  },
+  {
+    "link": "https://habr.com/ru/articles//ru/articles/1018966/",
+    "title": "Почему я перестал верить конверсиям в Яндекс Директе и что с этим делать через API",
+    "date": "2026-06-04"
   }
 ]

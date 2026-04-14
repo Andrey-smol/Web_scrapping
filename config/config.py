@@ -1,11 +1,7 @@
-
-
-
 class Config_:
     __URL = 'https://habr.com/ru/articles/'
-    __NUMBER_PAGES_VIEWING = 5
+    __NUMBER_PAGES_VIEWING = 50
     __KEYWORDS = ['дизайн', 'фото', 'web', 'python']
-
 
     @classmethod
     def get_number_pages(cls) -> int:
